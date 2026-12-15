@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>团子的彩虹农场</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css"></head>
+<body>
+<main id="game">
+<canvas id="sky"></canvas>
+<div id="isle"><canvas id="scene" width="256" height="256"></canvas><div id="zones"></div></div>
+<header><h1><i data-icon="bud"></i>团子的彩虹农场</h1><div id="date"><i data-icon="sun"></i><strong id="day"></strong><span></span><b id="weather">晴天</b></div><button id="sync">读取中…</button></header>
+<div id="top"><div id="money" class="panel"><i data-icon="coin"></i><b id="coins"></b><button id="plus" aria-label="打开商店">+</button></div><button id="sound" class="panel" aria-label="音效"><i data-icon="sound"></i></button><button class="panel" id="help" aria-label="玩法说明"><i data-icon="help"></i></button></div>
+<nav id="side"><button data-page="shop"><i data-icon="shop"></i><span>商店</span></button><button data-page="bag"><i data-icon="bag"></i><span>背包</span></button><button data-page="book"><i data-icon="book"></i><span>图鉴</span></button><button data-page="kitchen" id="cafe"><i data-icon="kitchen"></i><span>食堂</span></button></nav>
+<aside><button id="order" class="panel"><div class="pin"></div><strong>今日委托</strong><div id="want"></div><div id="meter"><div></div></div><div id="reward"></div></button><button id="sleep" class="panel"><i data-icon="moon"></i>下一天</button></aside>
+<footer><div id="tip" aria-live="polite"></div><div id="belt" class="panel"></div></footer>
+<div id="toast" role="status" hidden></div>
+<div id="shade" hidden><section role="dialog" aria-modal="true" aria-labelledby="heading" class="panel" id="dialog"><div id="head"><h2 id="heading"></h2><button aria-label="关闭" id="close">×</button></div><div id="content"></div></section></div>
+</main><script src="./art.js"></script><script src="./validate.js"></script><script src="./save.js"></script><script src="./kitchen.js"></script><script src="./game.js"></script>
+</body></html>
